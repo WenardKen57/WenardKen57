@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Wenard Ken</h1>
-<h3 align="center">A passionate front-end developer from Philippines!</h3>
+<h3 align="center">A passionate Full stack developer from Philippines!</h3>
 
 - I'm currently learning React
 - I'm looking to collaborate on **Open-source projects**
